@@ -1,5 +1,7 @@
 # Whereabot
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-whereabot-whereabot-76e77d93/badge.svg)](https://www.tensorblock.co/mcp/servers/github-whereabot-whereabot-76e77d93)
+
 Let your AI agent ask **your phone** where you are, on demand. You host the relay. Sign-in and user data live in Supabase.
 
 ```mermaid
